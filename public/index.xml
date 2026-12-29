@@ -6,7 +6,7 @@
     <description>Recent content on SecFortress</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Tue, 27 Oct 2026 22:56:23 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 07:04:37 +0100</lastBuildDate>
     <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Cooking With Fire</title>
@@ -52,6 +52,14 @@
       <pubDate>Fri, 13 Sep 2024 13:44:33 +0100</pubDate>
       <guid>http://localhost:1313/hacking/are_you_a_hacker/</guid>
       <description>The big question.....</description>
+    </item>
+    <item>
+      <title>Untitled 2026</title>
+      <link>http://localhost:1313/hacking/untitled_2026/</link>
+      <pubDate>Tue, 29 Dec 2026 07:04:37 +0100</pubDate>
+      <guid>http://localhost:1313/hacking/untitled_2026/</guid>
+      <description>&lt;p&gt;This year has been a lot, man. A whole lot.&lt;/p&gt;
+&lt;p&gt;But I&amp;rsquo;m not writing this one just for myself. I&amp;rsquo;m writing it for the people who fought, won, bled, stumbled, tried again, pushed through, and somehow made it out. I&amp;rsquo;m writing this for the people who didn&amp;rsquo;t necessarily get everything they wanted but refused to give up on themselves. The ones who lost a few things along the way, had to start over, questioned their decisions, and still found a way to keep going.&lt;/p&gt;</description>
     </item>
     <item>
       <title>CSRF Chained To XSS Leading To Account Takeover</title>
