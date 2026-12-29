@@ -1,6 +1,7 @@
 ---
 date: '2026-12-29T07:04:37+01:00'
 title: 'Untitled 2026'
+description: "I suppose I love this life; In spite of my clenched fist.."
 ---
 
 This year has been a lot, man. A whole lot.
